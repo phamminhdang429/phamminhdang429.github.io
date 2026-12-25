@@ -2288,6 +2288,85 @@ button {
   color: var(--accent-ink);
 }
 
+.contact-card--socials {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px clamp(18px, 2.2vw, 24px);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.socials-label {
+  flex: none;
+  color: var(--muted);
+  font-size: 0.66rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 8px 14px 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text);
+  transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease, transform 0.25s var(--ease);
+}
+
+.social-link > .icon {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+
+.social-text {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.social-name {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.social-handle {
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.social-link:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+  transform: translateY(-2px);
+}
+
+.social-link:hover .social-handle {
+  color: var(--accent-ink);
+  opacity: 0.72;
+}
+
 .qr-card {
   display: flex;
   flex-direction: column;
@@ -2969,6 +3048,9 @@ button {
   }
   .github-info {
     flex-basis: calc(100% - 70px);
+  }
+  .social-link {
+    flex: 1 1 100%;
   }
   .qr-frame {
     max-width: 260px;

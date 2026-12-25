@@ -36,7 +36,7 @@ Mở http://localhost:8080/. (Mở trực tiếp `index.html` bằng `file://` c
 
 Mở `content.js`. Mọi câu chữ đều có dạng `{ vi: "...", en: "..." }` (riêng tên riêng / tên công nghệ / email là chuỗi thuần).
 
-- `site` — tên, handle, email, GitHub, đường dẫn ảnh, URL, file QR.
+- `site` — tên, handle, email, GitHub, mạng xã hội (`socials`: Facebook, Instagram, Threads — sửa `url` hoặc thêm mục mới), đường dẫn ảnh, URL, file QR.
 - `ui` — nhãn giao diện (menu, bộ lọc, thông báo sao chép, tiêu đề tab…).
 - `hero`, `about`, `projects`, `contact`, `footer` — phần chữ của từng khu vực.
 - `items` — danh sách dự án. Mỗi dự án có các trường:
@@ -47,7 +47,7 @@ Mở `content.js`. Mọi câu chữ đều có dạng `{ vi: "...", en: "..." }`
 
 Bộ lọc và số đếm dự án tự tính từ `items`; không cần sửa `app.js`.
 
-> Hiện phần liên hệ có sẵn **email**, **GitHub** và **mã QR**. Nếu muốn thêm Facebook / Instagram / YouTube / Zalo…, hãy thêm biểu tượng vào `ICONS` và một thẻ liên hệ trong `contactTemplate()` ở `app.js` (hoặc nhờ người viết code bổ sung).
+> Hiện phần liên hệ có sẵn **email**, **GitHub**, **Facebook**, **Instagram**, **Threads** và **mã QR**. Muốn thêm mạng xã hội khác (YouTube, Zalo…), thêm biểu tượng vào `ICONS` trong `app.js` rồi thêm một mục vào `site.socials` trong `content.js`.
 
 ## Đổi tên miền & tạo lại mã QR
 
@@ -86,6 +86,6 @@ Không cần GitHub Actions hay bước build nào.
 
 - Tên, handle, email, avatar và dự án **VoxLens** lấy từ hồ sơ GitHub công khai `phamminhdang429` và repo `vox-lens` (release mới nhất `v1.1.0`, APK Android, giấy phép MIT).
 - Ảnh VoxLens là ảnh chụp giao diện thật của ứng dụng (API OCR được mô phỏng khi chụp).
-- Chưa có mạng xã hội nào khác ngoài GitHub vì chưa xác minh được tài khoản chính thức.
+- Facebook, Instagram, Threads lấy từ tài khoản đã đăng nhập/xác minh của chủ portfolio: Facebook `dang.pham.869766`, Instagram `mdawgn_`, Threads `phamminhdang429`.
 - Font: Space Grotesk, Manrope, Newsreader — giấy phép SIL Open Font License 1.1 (xem `assets/fonts/LICENSE-*.txt`).
 - Không có cookie, analytics hay theo dõi người dùng. Toàn bộ xử lý diễn ra trong trình duyệt.
