@@ -1,0 +1,21 @@
+{
+  "name": "phamminhdang429-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio song ngữ của Phạm Minh Đăng — HTML/CSS/JS thuần, không bước build.",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "qr": "bash scripts/generate-qr.sh"
+  },
+  "keywords": [
+    "portfolio",
+    "static-site",
+    "github-pages"
+  ],
+  "devDependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "playwright-core": "^1.66.1"
+  },
+  "private": true
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Phạm Minh Đăng — Học sinh đam mê lập trình</title>
+    <meta
+      name="description"
+      content="Portfolio cá nhân của Phạm Minh Đăng (denispham): giới thiệu bản thân, các dự án đang thực hiện và cách liên hệ."
+    />
+    <meta name="author" content="Phạm Minh Đăng" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://phamminhdang429.github.io/" />
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://phamminhdang429.github.io/" />
+    <meta property="og:title" content="Phạm Minh Đăng — Học sinh đam mê lập trình" />
+    <meta
+      property="og:description"
+      content="Mình biến những ý tưởng thành sản phẩm có ích. Khám phá dự án và kết nối với mình."
+    />
+    <meta property="og:image" content="https://phamminhdang429.github.io/assets/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Phạm Minh Đăng — Lập trình để giải quyết vấn đề thật." />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:site_name" content="Phạm Minh Đăng" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Phạm Minh Đăng — Học sinh đam mê lập trình" />
+    <meta
+      name="twitter:description"
+      content="Mình biến những ý tưởng thành sản phẩm có ích. Khám phá dự án và kết nối với mình."
+    />
+    <meta name="twitter:image" content="https://phamminhdang429.github.io/assets/img/og-image.jpg" />
+
+    <!-- Icons & manifest -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <!-- Self-hosted fonts -->
+    <link
+      rel="preload"
+      href="assets/fonts/space-grotesk-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/space-grotesk-vietnamese-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/newsreader-latin-wght-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Apply the saved theme before first paint to avoid a flash. -->
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("portfolio-theme");
+          if (theme === "light" || theme === "dark") {
+            document.documentElement.dataset.theme = theme;
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Phạm Minh Đăng",
+        "alternateName": "denispham",
+        "url": "https://phamminhdang429.github.io/",
+        "image": "https://phamminhdang429.github.io/assets/img/avatar.jpg",
+        "email": "mailto:phamminhdang429@gmail.com",
+        "jobTitle": "Student",
+        "description": "Học sinh đam mê lập trình, đang xây dựng VoxLens — công cụ đọc ảnh tiếng Việt thành giọng nói.",
+        "sameAs": ["https://github.com/phamminhdang429"],
+        "knowsAbout": [
+          "JavaScript",
+          "Python",
+          "Java",
+          "Node.js",
+          "Android",
+          "OCR",
+          "Text-to-Speech"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-skip>Chuyển đến nội dung chính</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+    <div id="app"></div>
+
+    <noscript>
+      <div class="noscript">
+        <h1>Phạm Minh Đăng — denispham</h1>
+        <p>
+          Trang này cần JavaScript để hiển thị đầy đủ. Bạn vẫn có thể liên hệ qua email
+          <a href="mailto:phamminhdang429@gmail.com">phamminhdang429@gmail.com</a> hoặc xem mã nguồn trên
+          <a href="https://github.com/phamminhdang429">GitHub</a>.
+        </p>
+        <p lang="en">
+          This site needs JavaScript for the full experience. You can still reach me at
+          <a href="mailto:phamminhdang429@gmail.com">phamminhdang429@gmail.com</a>.
+        </p>
+      </div>
+    </noscript>
+
+    <script src="content.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "Phạm Minh Đăng — Portfolio",
+  "short_name": "Đăng.",
+  "description": "Portfolio cá nhân của Phạm Minh Đăng (denispham): giới thiệu, dự án và liên hệ.",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0c0e",
+  "theme_color": "#0b0c0e",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

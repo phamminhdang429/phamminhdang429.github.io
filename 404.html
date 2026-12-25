@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Không tìm thấy trang — Phạm Minh Đăng</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("portfolio-theme");
+          if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      .notfound {
+        display: grid;
+        place-items: center;
+        min-height: 100svh;
+        padding: 32px 0;
+        text-align: center;
+      }
+      .notfound-code {
+        font-family: var(--font-display);
+        font-size: clamp(5rem, 20vw, 11rem);
+        font-weight: 600;
+        line-height: 0.9;
+        letter-spacing: -0.06em;
+        color: var(--accent-strong);
+      }
+      .notfound h1 {
+        margin: 18px 0 12px;
+        font-family: var(--font-display);
+        font-size: clamp(1.7rem, 4vw, 2.6rem);
+        font-weight: 600;
+        line-height: 1.1;
+        letter-spacing: -0.04em;
+      }
+      .notfound p {
+        max-width: 34rem;
+        margin: 0 auto 28px;
+        color: var(--muted);
+      }
+      .notfound-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container notfound" id="main">
+      <div>
+        <div class="notfound-code" aria-hidden="true">404</div>
+        <h1>Trang này không tồn tại.</h1>
+        <p>
+          Có thể đường dẫn đã thay đổi hoặc bị gõ nhầm. Quay về trang chủ để xem portfolio của mình nhé.
+        </p>
+        <p lang="en">This page doesn't exist. Head back home to see my portfolio.</p>
+        <div class="notfound-actions">
+          <a class="btn btn--primary" href="/">Về trang chủ</a>
+          <a class="btn btn--ghost" href="/#contact">Liên hệ</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
